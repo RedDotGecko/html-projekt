@@ -29,6 +29,36 @@ img {
     border-radius: 8px;
     border: 2px solid #191970;
 }
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    gap: 2rem;
+    align-items: start;
+}
+nav{
+    border: 2px solid #191970;
+    border-radius: 12px;
+    margin: 2rem 0;
+    background-color: #1e1e1e;
+    box-shadow: 0 4px 10px rgba(190, 190, 221, 0.15);
+    color: #bbbabae1;
+    a {
+        color: darkslateblue;
+    }
+    a:visited{
+        color: darkslateblue;
+    }
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.active{
+    color: darkorchid;
+}
+
 
 .intro {
     padding: 1.5rem;
@@ -49,4 +79,10 @@ a:hover {
 .intro:hover {
     transform: translateY(-4px);
     box-shadow: 0 8px 16px rgba(190, 190, 221, 0.25);
+}
+@media (max-width: 800px) {
+    .layout{
+        grid-template-columns: 1fr;
+    }
+
 }
