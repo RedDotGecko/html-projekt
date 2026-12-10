@@ -35,6 +35,11 @@ img {
     gap: 2rem;
     align-items: start;
 }
+iframe{
+    width: 100%;
+    max-width: 800px;
+    aspect-ratio: 1;
+}
 nav{
     border: 2px solid #191970;
     border-radius: 12px;
